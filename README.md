@@ -1,1 +1,1 @@
-# -linux-and-shell-scripting-basics
+# linux-and-shell-scripting-basics
